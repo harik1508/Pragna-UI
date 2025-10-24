@@ -1,0 +1,113 @@
+/* contact.module.css */
+
+/* Talk Section */
+.talk {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #0078d4;
+    color: white;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    margin-bottom: 30px; /* Add margin to create space between the talk section and the form */
+  }
+  
+  .talk h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .talk p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+  
+  .talk span {
+    color: #ffdd57;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .talk span:hover {
+    text-decoration: underline;
+  }
+  
+  /* Form Section */
+  .form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 30px; /* Add margin-top to ensure space between the form and top of the page */
+  }
+  
+  .form form {
+    width: 100%;
+  }
+  
+  .field {
+    margin-bottom: 20px;
+    display: block;
+    width: 100%;
+  }
+  
+  .field input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    color: #333;
+    background-color: #f9f9f9;
+    transition: all 0.3s ease;
+  }
+  
+  .field input:focus {
+    border-color: #0078d4;
+    outline: none;
+    background-color: #eaf4ff;
+  }
+  
+  .field input[type="submit"] {
+    background-color: #0078d4;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .field input[type="submit"]:hover {
+    background-color: #005bb5;
+  }
+  
+  .field input[type="submit"]:active {
+    background-color: #00448f;
+  }
+  
+  /* Responsive Styles */
+  @media (max-width: 768px) {
+    .talk h1 {
+      font-size: 2rem;
+    }
+  
+    .talk p {
+      font-size: 1rem;
+    }
+  
+    .form {
+      padding: 20px;
+    }
+  
+    .field input {
+      padding: 10px;
+      font-size: 0.9rem;
+    }
+  }
+  

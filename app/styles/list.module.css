@@ -1,0 +1,154 @@
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed; 
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  min-width: 120px; 
+  word-wrap: break-word; 
+}
+
+.table th {
+  background-color: #0070f3;
+  color: white;
+  font-weight: bold;
+}
+
+.table td.description {
+  width: 250px; 
+  white-space: normal; 
+  word-wrap: break-word; 
+}
+
+.table td.price {
+  width: 100px; 
+  text-align: right;
+}
+
+.table td.attributes,
+.table td.media {
+  white-space: pre-wrap; 
+  word-break: break-word;
+  text-align: left;
+}
+
+.actions button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.actions .edit {
+  background-color: #4caf50;
+  color: white;
+}
+
+.actions .delete {
+  background-color: #f44336;
+  color: white;
+}
+
+/* Styling for empty message */
+.emptyMessage {
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Scrollable container for table */
+.tableContainer {
+  overflow-x: auto;
+}
+/* Page container styling */
+.pageContainer {
+  margin: 20px auto;
+  max-width: 1200px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Header section styling */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Title styling */
+.title {
+  font-size: 24px;
+  color: #333;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Add button styling */
+.addButton {
+  background-color: #0070f3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.addButton:hover {
+  background-color: #005bb5;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* List container styling */
+.listContainer {
+  margin-top: 20px;
+  background-color: #ffffff;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Table-specific styles */
+.tableContainer {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.table th {
+  background-color: #0070f3;
+  color: white;
+}
+
+.actions .edit {
+  background-color: #4caf50;
+  color: white;
+}
+
+.actions .delete {
+  background-color: #f44336;
+  color: white;
+}
